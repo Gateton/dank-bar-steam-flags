@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -82,7 +83,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "sports_esports"
                 color: Theme.primary
                 anchors.verticalCenter: parent.verticalCenter
@@ -102,7 +103,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "sports_esports"
                 color: Theme.primary
                 anchors.horizontalCenter: parent.horizontalCenter
@@ -154,7 +155,7 @@ PluginComponent {
                             Row {
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     name: modelData.icon
                                     color: modelData.color
                                     anchors.verticalCenter: parent.verticalCenter
@@ -209,7 +210,7 @@ PluginComponent {
                                                 width: parent.width - copyIcon.width - parent.spacing
                                             }
 
-                                            DankIcon {
+                                            DIcon {
                                                 id: copyIcon
                                                 name: card.justCopied ? "check_circle" : "content_copy"
                                                 color: card.justCopied
